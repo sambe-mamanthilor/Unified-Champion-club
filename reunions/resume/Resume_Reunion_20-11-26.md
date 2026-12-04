@@ -108,20 +108,20 @@ L'application doit permettre aux joueurs **d'échanger** entre eux.
 - [x] Créer le dépôt GitHub
 - [ ] Inviter l'enseignant sur le dépôt GitHub
 - [x] Déposer l'enregistrement et la transcription de la réunion du 20/11
-- [ ] Rédiger le compte rendu de la réunion du 20/11 dans `reunions/`
+- [x] Rédiger le compte rendu de la réunion du 20/11 dans `reunions/`
 - [x] Créer le Trello
 - [ ] Remplir le Trello avec des tâches courtes (responsable + échéance)
-- [ ] Envoyer l'invitation Google Agenda pour la réunion hebdo (vendredi, 15 min)
+
 - [ ] Après chaque réunion : enregistrement + transcription + compte rendu sur le GitHub
 
 ### Spécifications à rédiger
 - [ ] Récupérer et analyser l'application existante (inscription, IP, résultats, progression)
-- [ ] Spécifier la liaison compte Riot (à réparer) et l'accès à l'API Riot (clé API, données récupérables)
+- [ ] Spécifier la liaison compte Riot (à réparer) et l'accès à l'API Riot (clé API, données récupérables). ici api tierce henrik, normalement cassée
 - [ ] Spécifier la détection de présence : IP de la salle **+** activité Riot sur le même créneau
 - [ ] Spécifier le calcul / l'affichage de la progression à partir des données Riot
 - [ ] Spécifier le suivi de l'engagement en compétition
 - [ ] Spécifier le fil d'actualité (matchs, scrims, recherches de joueurs)
-- [ ] Spécifier l'intégration Discord (webhooks, bot, etc.)
+- [ ] Spécifier l'intégration Discord (webhooks, bot, etc.). en passant, passer les png au svg
 - [ ] Spécifier la messagerie / les échanges entre joueurs
 - [ ] Spécifier le parcours d'inscription + validation des comptes par l'enseignant (rôles : joueur, admin)
 
@@ -130,8 +130,19 @@ L'application doit permettre aux joueurs **d'échanger** entre eux.
 ## 5. Questions à poser à l'enseignant
 
 1. Quels jeux Riot sont concernés (League of Legends, Valorant, TFT…) ? Quels indicateurs de progression comptent (rang, winrate, KDA…) ?
+Valo, league, rocket league, cs (mario kart 8 deluxe si possible)
+
 2. Où est le code de l'application existante, et sous quelle techno ?
+vue
+
 3. Quelle(s) adresse(s) IP correspondent à la salle ?
+a voir sur place
+
 4. Comment mesure-t-on concrètement « l'engagement en compétition » (inscriptions, matchs officiels, résultats) ?
+participation, bonus si resultats
+
 5. Plateforme visée : web, mobile, ou les deux ?
+web pour l'appli, le site vitrine a les deux
+
 6. Avons-nous un accès administrateur au serveur Discord Unified Champions ?
+aucune idée j'y suis pas
