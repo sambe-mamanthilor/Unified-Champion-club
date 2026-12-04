@@ -33,6 +33,9 @@ L'enseignant ne veut plus faire l'appel : l'assiduité doit être enregistrée a
 
 ### 2.2 Suivre la progression
 
+- clé non officielle (henrik si non obsolète, sinon https://valorant-api.com/ si gratuit) **pour le dev uniquement**
+- pour la prod, demander une clé officielle a Riot par mail (expliquer la situation, montrer les maquettes). réponse en 3 semaines donc faut s'y prendre **tot**
+
 - **Source des données : le compte Riot** du joueur (historique et résultats de matchs, rang, statistiques).
 - Les résultats sont enregistrés dans l'application pour visualiser la **progression** de chaque joueur dans le temps.
 
@@ -106,7 +109,7 @@ L'application doit permettre aux joueurs **d'échanger** entre eux.
 
 ### Organisation
 - [x] Créer le dépôt GitHub
-- [ ] Inviter l'enseignant sur le dépôt GitHub
+- [x] Inviter l'enseignant sur le dépôt GitHub
 - [x] Déposer l'enregistrement et la transcription de la réunion du 20/11
 - [x] Rédiger le compte rendu de la réunion du 20/11 dans `reunions/`
 - [x] Créer le Trello
